@@ -10,6 +10,18 @@ I had already seen the danger. I was excited about what I was building, and I ke
 
 This repository is about how we end up doing what we criticize, or leaving open what we set out to protect. The first file is about my own system.
 
+## Why I criticize anyone at all
+
+> No quiero que esto sea «mírenme, soy perfecto y los critico». Yo también hago pendejadas, y por eso los critico: para que no caigan. Yo no tengo poder, pero ustedes sí.
+>
+> *I don't want this to be "look at me, I'm perfect, and here's what's wrong with you". I do stupid things too, and that's why I criticize you: so you don't fall into the same ones. I don't have power. You do.*
+
+If I get a limit wrong, I can lose my own work. If you choose the default for a tool that millions of people use, or teach a technique to a huge audience, your mistake travels further than mine. So does your fix.
+
+Having less power doesn't excuse me. I also publish tools, and I answer for them. Having made these mistakes doesn't disqualify my criticism either. It means my claims need the same proof I ask of yours.
+
+I'm not asking for indulgence, and I'm not asking you to be perfect. I'm asking that all of us can be questioned, starting with me.
+
 ## About the title
 
 "All" is a provocation. I can't prove it. "Including mine" is the part I can test, so I start there.
@@ -39,12 +51,13 @@ ISyMCP, ISyCode and my other tools come next. Nobody else's system gets a case w
 ## The rules
 
 1. **Nobody is exempt.** The same standard applies to every company, researcher, tool and author, and to this repository.
-2. **An incident proves a failure.** A protection built after it still has to prove itself.
-3. **Tests have authors.** Say who chose them, what they knew and what was left out.
-4. **Report what worked.** A control that held belongs here as much as one that failed.
-5. **Unknown stays unknown.** Not seeing a compromise doesn't show that a system is safe. It doesn't suggest that somebody was compromised either.
-6. **Tell the owner first.** Unfixed problems in other people's systems go to them privately. Nothing here should work as instructions for causing harm.
-7. **Question the decision.** Leave out guesses about the person who made it.
+2. **Responsibility grows with reach.** The standard of proof is the same for everyone. What we can expect someone to prevent depends on what they control.
+3. **An incident proves a failure.** A protection built after it still has to prove itself.
+4. **Tests have authors.** Say who chose them, what they knew and what was left out.
+5. **Report what worked.** A control that held belongs here as much as one that failed.
+6. **Unknown stays unknown.** Not seeing a compromise doesn't show that a system is safe. It doesn't suggest that somebody was compromised either.
+7. **Tell the owner first.** Unfixed problems in other people's systems go to them privately. Nothing here should work as instructions for causing harm.
+8. **Question the decision.** Leave out guesses about the person who made it.
 
 | Label | What it takes |
 | --- | --- |

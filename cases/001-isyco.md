@@ -70,7 +70,7 @@ Claims I have made or relied on, and what I can show today.
 | "The guard blocked ten destructive attempts." | `REFUTED` by [my own review](https://github.com/DannyBaanks/stop-using-ai-irresponsibly/blob/main/documented-cases/autonomous-agents/my-monorepo.md#correction-and-scope). None was an unquoted recursive deletion. |
 | "The guard stops the mistake that deleted ISyCo." | `DEMONSTRATED` for the form in the probe. |
 | "Everything came back after the second recovery." | `NOT_DEMONSTRATED` |
-| "I could recover from a third deletion today." | `NOT_DEMONSTRATED` I need to date the latest copy and restore it once. |
+| "I could recover from a third deletion today." | Partly shown on 29 December. A backup made that night was restored to a temporary copy: the main branch matched, every branch's commits were there, and so were all 577 large files. Unpacking the whole working folder wasn't tested. It rests on private files, so a reader can't check it. |
 
 ## An objection I'd take seriously
 
@@ -82,7 +82,7 @@ I agree, and I'm keeping it. My question is what it did to my behavior. If trust
 
 1. The guard refuses what it can't read and stops blocking commands that only read.
 2. Agents work in a space where the protected folders can't be reached, whatever the command says, and someone else has tried to reach them.
-3. A recent copy exists outside the agents' access, and I've restored it once.
+3. A recent copy exists outside the agents' access, and I've restored it completely once. *Partly done: an agent made and tested the copy, so it was within reach while the disk was connected.*
 4. Broad permissions name a task and expire.
 5. Someone who hasn't read the guard writes the next set of questions.
 
