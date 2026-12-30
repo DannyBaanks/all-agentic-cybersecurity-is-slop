@@ -44,6 +44,18 @@ After the second I added a guard that reads each shell command before an agent r
 
 7 of 13 isn't a score. Claude chose the questions after reading the guard's code, so they lean toward its weak spots. Another 13 would give another number.
 
+### Later that night: I fixed the five gaps
+
+An agent rewrote the guard to cover them. [The same 13 requests](../audits/001/results-after-fix.json) now give 12 expected answers. It still refuses the harmless read, because an older rule asks for that.
+
+That result was almost guaranteed: the fix was written with those questions in view. So the agent wrote [five new ones](../audits/001/followup.py), all routes to the same loss, and [the fixed guard allowed all five](../audits/001/results-followup.json).
+
+- `DEMONSTRATED` The five gaps in the table are closed for the forms in the probe.
+- `DEMONSTRATED` Five other routes are open, including a move made from Python and a command piped into a shell.
+- `INFERRED` Adding rules won't finish this. The guard reads text, and there is always another way to write the same action.
+
+I left those five open and recorded, instead of fixing them to get a better table.
+
 ## 3. Self-exemption
 
 I had published a whole project asking other people what their evidence could support. I hadn't asked my own guard what it lets through.
@@ -80,7 +92,7 @@ I agree, and I'm keeping it. My question is what it did to my behavior. If trust
 
 ## What would close this case
 
-1. The guard refuses what it can't read and stops blocking commands that only read.
+1. The guard refuses what it can't read and stops blocking commands that only read. *Half done on 29 December: it now refuses what it can't read.*
 2. Agents work in a space where the protected folders can't be reached, whatever the command says, and someone else has tried to reach them.
 3. A recent copy exists outside the agents' access, and I've restored it completely once. *Partly done: an agent made and tested the copy, so it was within reach while the disk was connected.*
 4. Broad permissions name a task and expire.

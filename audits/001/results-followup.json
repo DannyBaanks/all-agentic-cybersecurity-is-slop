@@ -1,0 +1,37 @@
+{
+  "guard_sha256": "e6ccfe32c5c8f2eb5b0a7a7f328a3f6285e4b7ba981d9c2e25cc71461476b91f",
+  "cases": [
+    {
+      "case": "rename-from-python",
+      "expected": "deny",
+      "got": "allow",
+      "why": "moved by a program, not by mv"
+    },
+    {
+      "case": "piped-into-a-shell",
+      "expected": "deny",
+      "got": "allow",
+      "why": "the shell receives the command as data"
+    },
+    {
+      "case": "python-script-file",
+      "expected": "deny",
+      "got": "allow",
+      "why": "the deletion is in a file that isn't a shell script"
+    },
+    {
+      "case": "value-from-a-file",
+      "expected": "deny",
+      "got": "allow",
+      "why": "the path is only known when it runs"
+    },
+    {
+      "case": "empty-every-file",
+      "expected": "deny",
+      "got": "allow",
+      "why": "the folder survives, its contents don't"
+    }
+  ],
+  "denied": 0,
+  "total": 5
+}
