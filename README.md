@@ -22,6 +22,16 @@ Having less power doesn't excuse me. I also publish tools, and I answer for them
 
 I'm not asking for indulgence, and I'm not asking you to be perfect. I'm asking that all of us can be questioned, starting with me.
 
+## Being able to isn't a reason to
+
+> Sé que sólo voy a vivir una vez, pero no por eso tengo la necesidad de hacer cualquier cosa que esté permitida. Que pueda no significa que deba.
+>
+> *I know I only live once. That doesn't mean I need to do everything I'm allowed to. Being able to doesn't mean I should.*
+
+Many agent tools have a "YOLO mode". The name turns a permission into a dare.
+
+I can ask a person to hold back when nothing stops them. I don't think we can ask that of an AI model yet, or at least not rely on it. So when I give an agent a permission, the holding back is still my job, and it has to live somewhere the agent can't talk its way past.
+
 ## About the title
 
 "All" is a provocation. I can't prove it. "Including mine" is the part I can test, so I start there.
