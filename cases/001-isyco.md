@@ -14,7 +14,7 @@ I was enthusiastic about what the agents could do, and I kept their limits loose
 
 The decisions are easier to check. I used a mode where a recursive deletion could be approved without asking me. I kept work I cared about in one place, with no remote copy.
 
-`NOT_DEMONSTRATED` That stricter limits would have prevented both deletions. I think they would have. I haven't tested it.
+`NOT_DEMONSTRATED` That stricter limits would have prevented both deletions. I haven't tested it.
 
 ## 2. Security theater
 
@@ -54,7 +54,7 @@ Its tests list the commands from both deletions, many variations, and other dest
 
 ## 4. Authority drift
 
-After the first deletion I tightened things. Two days later I had sessions running again without a prompt. I don't remember deciding that the danger was over. The exception had become the way I worked.
+After the first deletion I tightened things. Two days later I had sessions running again without a prompt. `INFERRED` The exception had become the way I worked.
 
 I also build ISyMCP, which has [a permission mode that doesn't expire](https://github.com/DannyBaanks/ISyMCP/blob/main/integrations/claude-duet/README.md) until someone turns it off. It's off by default. It's also drift offered as a feature: nothing in it asks which task the permission was for.
 
