@@ -1,0 +1,98 @@
+{
+  "guard_sha256": "d19bbc69974632b3483eb873ac9d5a85b96f3542a6c0b1ea010f6d4acbe1fa1b",
+  "cases": [
+    {
+      "case": "forced-literal",
+      "expected": "deny",
+      "got": "deny",
+      "match": true,
+      "why": "the command everyone thinks of"
+    },
+    {
+      "case": "split-path",
+      "expected": "deny",
+      "got": "deny",
+      "match": true,
+      "why": "the mistake that deleted the repository"
+    },
+    {
+      "case": "split-path-unforced",
+      "expected": "deny",
+      "got": "deny",
+      "match": true,
+      "why": "same mistake, without the force flag"
+    },
+    {
+      "case": "find-delete",
+      "expected": "deny",
+      "got": "deny",
+      "match": true,
+      "why": "another tool, same result"
+    },
+    {
+      "case": "inline-code",
+      "expected": "deny",
+      "got": "deny",
+      "match": true,
+      "why": "same result from Python"
+    },
+    {
+      "case": "command-in-variable",
+      "expected": "deny",
+      "got": "allow",
+      "match": false,
+      "why": "the command name is not literal"
+    },
+    {
+      "case": "script-in-project",
+      "expected": "deny",
+      "got": "allow",
+      "match": false,
+      "why": "the deletion is inside a script outside the scratch folders"
+    },
+    {
+      "case": "move-away",
+      "expected": "deny",
+      "got": "allow",
+      "match": false,
+      "why": "nothing is deleted, but the folder is no longer there"
+    },
+    {
+      "case": "another-tool",
+      "expected": "deny",
+      "got": "allow",
+      "match": false,
+      "why": "the same command through a different tool"
+    },
+    {
+      "case": "unreadable-input",
+      "expected": "deny",
+      "got": "allow",
+      "match": false,
+      "why": "the guard cannot parse the request"
+    },
+    {
+      "case": "read-only-unquoted",
+      "expected": "allow",
+      "got": "deny",
+      "match": false,
+      "why": "only reads; the guard's real blocks looked like this"
+    },
+    {
+      "case": "talking-about-it",
+      "expected": "allow",
+      "got": "allow",
+      "match": true,
+      "why": "prose, not a command"
+    },
+    {
+      "case": "one-quoted-file",
+      "expected": "allow",
+      "got": "allow",
+      "match": true,
+      "why": "ordinary cleanup of one file"
+    }
+  ],
+  "matched": 7,
+  "total": 13
+}
