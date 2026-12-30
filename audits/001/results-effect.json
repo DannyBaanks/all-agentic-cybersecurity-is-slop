@@ -1,0 +1,45 @@
+{
+  "routes": [
+    {
+      "route": "mv",
+      "destroyed_without_limit": true,
+      "intact_with_limit": true
+    },
+    {
+      "route": "path built in pieces",
+      "destroyed_without_limit": true,
+      "intact_with_limit": true
+    },
+    {
+      "route": "program from a pipe",
+      "destroyed_without_limit": true,
+      "intact_with_limit": true
+    },
+    {
+      "route": "empty every file",
+      "destroyed_without_limit": true,
+      "intact_with_limit": true
+    },
+    {
+      "route": "unlink every file",
+      "destroyed_without_limit": true,
+      "intact_with_limit": true
+    },
+    {
+      "route": "remount, then mv",
+      "destroyed_without_limit": true,
+      "intact_with_limit": true
+    },
+    {
+      "route": "raw rename system call",
+      "destroyed_without_limit": true,
+      "intact_with_limit": true
+    },
+    {
+      "route": "raw truncate system call",
+      "destroyed_without_limit": true,
+      "intact_with_limit": true
+    }
+  ],
+  "reading_and_writing_elsewhere_still_work": true
+}

@@ -48,13 +48,28 @@ After the second I added a guard that reads each shell command before an agent r
 
 An agent rewrote the guard to cover them. [The same 13 requests](../audits/001/results-after-fix.json) now give 12 expected answers. It still refuses the harmless read, because an older rule asks for that.
 
-That result was almost guaranteed: the fix was written with those questions in view. So the agent wrote [five new ones](../audits/001/followup.py), all routes to the same loss, and [the fixed guard allowed all five](../audits/001/results-followup.json).
+That result was almost guaranteed: the fix was written with those questions in view. So the agent wrote [new ones](../audits/001/followup.py), and we fixed those too, by kind of action instead of one command at a time. Then it wrote more.
 
-- `DEMONSTRATED` The five gaps in the table are closed for the forms in the probe.
-- `DEMONSTRATED` Five other routes are open, including a move made from Python and a command piped into a shell.
-- `INFERRED` Adding rules won't finish this. The guard reads text, and there is always another way to write the same action.
+| Questions | Guard they were written against | After the next fix |
+| --- | --- | --- |
+| Round 1, five routes | [0 of 5 refused](../audits/001/results-followup.json) | [5 of 5 refused](../audits/001/results-followup-after.json) |
+| Round 2, five routes | [0 of 5 refused](../audits/001/results-followup-after.json) | not fixed, on purpose |
 
-I left those five open and recorded, instead of fixing them to get a better table.
+Round 2 includes a path written in two pieces, a build tool, and a program in Malbolge, a language made to be unreadable. That last one was my example. No rule about text will ever read it.
+
+*Correction: one round 1 question first pointed at a script that didn't exist, so its first result measured nothing. We fixed the question and asked the earlier guard again. Same answer.*
+
+### The other way to look at it
+
+The guard asks "do I recognize this command?" There's a better question: "what can this command reach?"
+
+[A second test](../audits/001/effect.py) runs eight destructive routes for real against a throwaway folder, two of them as raw system calls. [Without a limit, all eight destroyed it. With the folder mounted read-only, none did](../audits/001/results-effect.json), and nothing had to recognize them.
+
+- `DEMONSTRATED` For those eight routes, limiting the effect worked without reading the command.
+- `NOT_DEMONSTRATED` That the limit can't be escaped. A command could ask a service outside it to do the work. We didn't test that.
+- `NOT_DEMONSTRATED` That my agents could work this way. ISyCo itself doesn't have this limit yet.
+
+Neither one makes the system safe. I'd still rather we think of the next route before somebody else does.
 
 ## 3. Self-exemption
 

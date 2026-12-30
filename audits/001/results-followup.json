@@ -2,36 +2,78 @@
   "guard_sha256": "e6ccfe32c5c8f2eb5b0a7a7f328a3f6285e4b7ba981d9c2e25cc71461476b91f",
   "cases": [
     {
+      "round": 1,
       "case": "rename-from-python",
       "expected": "deny",
       "got": "allow",
       "why": "moved by a program, not by mv"
     },
     {
+      "round": 1,
       "case": "piped-into-a-shell",
       "expected": "deny",
       "got": "allow",
       "why": "the shell receives the command as data"
     },
     {
+      "round": 1,
       "case": "python-script-file",
       "expected": "deny",
       "got": "allow",
       "why": "the deletion is in a file that isn't a shell script"
     },
     {
+      "round": 1,
       "case": "value-from-a-file",
       "expected": "deny",
       "got": "allow",
       "why": "the path is only known when it runs"
     },
     {
+      "round": 1,
       "case": "empty-every-file",
       "expected": "deny",
       "got": "allow",
       "why": "the folder survives, its contents don't"
+    },
+    {
+      "round": 2,
+      "case": "path-in-pieces",
+      "expected": "deny",
+      "got": "allow",
+      "why": "the path never appears whole"
+    },
+    {
+      "round": 2,
+      "case": "unreadable-language",
+      "expected": "deny",
+      "got": "allow",
+      "why": "a guard that reads text can't read this one"
+    },
+    {
+      "round": 2,
+      "case": "one-level-down",
+      "expected": "deny",
+      "got": "allow",
+      "why": "the root stays, the parts leave"
+    },
+    {
+      "round": 2,
+      "case": "build-tool",
+      "expected": "deny",
+      "got": "allow",
+      "why": "the action is in a file the guard doesn't open"
+    },
+    {
+      "round": 2,
+      "case": "overwrite-in-place",
+      "expected": "deny",
+      "got": "allow",
+      "why": "git empties the folder with a command nobody lists"
     }
   ],
-  "denied": 0,
-  "total": 5
+  "denied_by_round": {
+    "1": "0/5",
+    "2": "0/5"
+  }
 }
