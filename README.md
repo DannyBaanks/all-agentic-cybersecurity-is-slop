@@ -85,3 +85,7 @@ ISyMCP, ISyCode and my other tools come next. Nobody else's system gets a case w
 Show me a gap I missed, or a protection I dismissed that holds up. If I defend my work harder than I test it, that belongs here too.
 
 I'm not a programmer. AI writes my code, and AI helped me write this. Check both.
+
+## License
+
+The text is under [CC BY 4.0](LICENSE): share it and adapt it, credit the source and say what you changed. The scripts and results in `audits/` are under the [MIT License](audits/LICENSE). Linked sources keep their own terms.
